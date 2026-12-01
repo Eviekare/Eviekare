@@ -1,4 +1,4 @@
-👋 Hi, I'm **@Eviekare** — a Software Engineering graduate with First Class Honours and a strong interest in Data Engineering, Data Analytics, and building technology-driven solutions.
+👋 Hi, I'm **@Eviekare** a Software Engineering graduate with First Class Honours and a strong interest in Data Engineering, Data Analytics, and building technology-driven solutions.
 
 I enjoy working with data, developing software applications, and exploring how technology can transform raw information into meaningful insights. My approach combines problem-solving, continuous learning, and a genuine curiosity about how systems work.
 
