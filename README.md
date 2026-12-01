@@ -1,23 +1,30 @@
-👋 Hi, I’m @Eviekare, a dedicated Software Engineer with a strong interest in Data Engineering. I’m pursuing a degree in Software Engineering at KCA University, where I focus on building scalable applications and designing data pipelines that turn raw information into meaningful insights.
+👋 Hi, I'm **@Eviekare** — a Software Engineering graduate with First Class Honours and a strong interest in Data Engineering, Data Analytics, and building technology-driven solutions.
 
-👨‍💻 Technical Skills
+I enjoy working with data, developing software applications, and exploring how technology can transform raw information into meaningful insights. My approach combines problem-solving, continuous learning, and a genuine curiosity about how systems work.
 
-Programming: Python (my go-to language), Java, SQL
+### 👩🏽‍💻 Technical Skills
 
-Databases: MySQL, PostgreSQL
+**Programming:** Python, Java, SQL, C#
 
-Data Engineering & Analysis: ETL workflows, Machine Learning, Pandas, NumPy
+**Databases:** MySQL, PostgreSQL
 
-🚀 Projects & Experience
+**Data & Analytics:** Pandas, NumPy, Data Cleaning, Data Processing, Data Analysis, ETL Concepts
 
-Developed a restaurant management system using Java and MySQL to streamline operations.
+**Tools & Technologies:** Git, GitHub, Jupyter Notebook, Linux
 
-Built a data-driven application in Python and SQL to process, analyze, and visualize datasets for decision-making.
+### 🚀 Projects & Practical Experience
 
-Designed scalable data workflows, applying analytics and automation to optimize processes.
+- **Restaurant Management System:** Developed a Java and MySQL-based application to support restaurant operations and data management.
+- **Data Analysis Projects:** Used Python and SQL to process, explore, analyse, and derive insights from datasets.
+- **Software Development:** Applied programming, database management, and problem-solving skills to develop practical software solutions.
 
-🔍 Interests  
-I’m passionate about solving real-world problems through data engineering and analytics. My goal is to contribute to projects that harness data to improve efficiency, uncover insights, and drive innovation.
+### 💡 Professional Interests
+
+I'm particularly interested in Data Engineering, Data Analytics, FinTech, and backend development.
+
+I enjoy exploring how data pipelines, databases, automation, and software systems can improve efficiency and support better decision-making.
+
+I'm always looking to learn, build, collaborate, and contribute to meaningful projects while growing as a technology professional.
 
 📫 Let’s connect! Reach out at evalynmwangi22@gmail.com
 
